@@ -1,6 +1,6 @@
 ## Welcome to the zukiJS Wiki!
 
-The `zukiJS` module is the Javascript adaptation of the [`zukiPY`](https://github.com/Launchers-1/zukiPy) Python module which is designed to interact with the [ZukiJourney](https://zukijourney.xyzbot.net/) API for chat and image interactions using various AI models (including a Free GPT-4, Claude, Mistral, and more...).
+The `zukiJS` module is designed to interact with the [ZukiJourney](https://zukijourney.xyzbot.net/) API for chat and image interactions using various AI models (including a Free GPT-4, Claude, Mistral, and more...).
 To use these models, as well as gain access to the api, please visit [our Discord server](https://discord.gg/zukijourney) and claim your API key.
 ```js
 import { ZukiCall } from "./Modules/ZukiCall.js";
